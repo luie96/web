@@ -1,0 +1,12 @@
+# 排除node_modules（服务器自己装，不用传）
+node_modules/
+# 排除环境变量文件（如有，避免敏感信息泄露）
+.env
+.env.prod
+# 排除日志/缓存文件
+logs/
+*.log
+# 排除编辑器配置文件（Cursor/VSCode）
+.idea/
+.vscode/
+.DS_Store

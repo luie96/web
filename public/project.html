@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects - Zhou Lu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="top"></div>
+    <div class="social-bar">
+      <div class="social-inner">
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+          <span class="social-icon">GH</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+          <span class="social-icon">in</span>
+        </a>
+      </div>
+    </div>
+
+    <header class="navbar">
+      <div class="navbar-inner">
+        <div class="navbar-left">
+          <a href="#top" class="brand">Shania</a>
+        </div>
+        <nav class="navbar-center">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="experience.html" class="nav-link">Experience</a>
+          <a href="project.html" class="nav-link active">Project</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="resume.html" class="btn btn-outline-primary nav-resume-btn">Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <div class="section-block">
+          <div class="project-header-wrapper">
+            <div class="project-header-top-row">
+              <div class="section-header project-header-left">
+                <h2>🚀 Technical Projects</h2>
+              </div>
+              <div class="project-filters project-header-right">
+                <button class="project-filter-btn active" data-project-filter="全部">
+                  All
+                </button>
+                <button class="project-filter-btn" data-project-filter="全栈开发">
+                  Full-Stack Development
+                </button>
+                <button class="project-filter-btn" data-project-filter="网络安全">
+                  Cybersecurity
+                </button>
+                <button class="project-filter-btn" data-project-filter="AI应用">
+                  AI Applications
+                </button>
+                <button class="project-filter-btn" data-project-filter="教育工具">
+                  Educational Tools
+                </button>
+              </div>
+            </div>
+            <p class="section-subtitle project-header-subtitle">
+              Hands-on technical projects in full-stack development, network
+              security, and AI applications.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-list">
+          <article class="card project-full" data-project-category="网络安全">
+            <header class="card-header">
+              <div>
+                <div class="project-title-row">
+                  <h3 class="card-title">NIDS Intrusion Detection System</h3>
+                  <span class="tag-soft">Network Security</span>
+                </div>
+                <p class="card-subtitle">
+                  Network Intrusion Detection System
+                </p>
+                <p class="card-subtitle">
+                  Lead Developer · 2023.09 – 2024.03
+                </p>
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="card-label">Core tech stack:</div>
+              <div class="tag-list">
+                <span class="tag-soft">Python</span>
+                <span class="tag-soft">Scikit-learn</span>
+                <span class="tag-soft">Scapy</span>
+                <span class="tag-soft">MySQL</span>
+                <span class="tag-soft">Django</span>
+                <span class="tag-soft">Random Forest</span>
+              </div>
+
+              <div class="project-details">
+                <p class="card-label">Project details:</p>
+                <ul class="bullet-list">
+                  <li>
+                    Built a machine learning–based network intrusion detection
+                    system using a Random Forest algorithm to classify network
+                    traffic in real time.
+                  </li>
+                  <li>
+                    Detected multiple attack vectors including DoS, Probe, R2L,
+                    and U2R, enabling automated analysis of large-scale network
+                    traffic.
+                  </li>
+                  <li>
+                    Designed a complete backend pipeline for traffic capture,
+                    feature extraction, model inference, and alert
+                    visualization.
+                  </li>
+                  <li>
+                    Delivered a Django-based web console for real-time
+                    monitoring and historical data queries.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-outcome">
+                <p class="card-label">Key outcomes:</p>
+                <p>
+                  Validated on the KDD Cup 99 dataset, achieving a detection
+                  accuracy of <strong>96.99%</strong> and an F1-score of 0.97.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-full" data-project-category="AI应用">
+            <header class="card-header">
+              <div>
+                <div class="project-title-row">
+                  <h3 class="card-title">
+                    AI Archaeology Similarity Analysis Platform
+                  </h3>
+                  <span class="tag-soft">AI Applications</span>
+                </div>
+                <p class="card-subtitle">
+                  AI-Powered Archaeological Similarity Analysis Platform
+                </p>
+                <p class="card-subtitle">
+                  Full-Stack Developer · 2023.03 – 2023.08
+                </p>
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="card-label">Core tech stack:</div>
+              <div class="tag-list">
+                <span class="tag-soft">Python</span>
+                <span class="tag-soft">Neo4j</span>
+                <span class="tag-soft">Django</span>
+                <span class="tag-soft">React</span>
+                <span class="tag-soft">Graph Neural Network</span>
+                <span class="tag-soft">REST API</span>
+              </div>
+
+              <div class="project-details">
+                <p class="card-label">Project details:</p>
+                <ul class="bullet-list">
+                  <li>
+                    Developed an AI-assisted analysis platform for archaeological
+                    research, using graph neural networks to compute similarity
+                    between artifacts.
+                  </li>
+                  <li>
+                    Stored artifact data in a Neo4j graph database, supporting
+                    multi-dimensional relational queries and knowledge-graph
+                    visualization.
+                  </li>
+                  <li>
+                    Built a React-based interactive UI for intuitive
+                    visualization of relationships between artifacts.
+                  </li>
+                  <li>
+                    Implemented unified CRUD APIs for artifact data using Django
+                    REST Framework.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-outcome">
+                <p class="card-label">Key outcomes:</p>
+                <p>
+                  Awarded <strong>Third Prize</strong> in the Sichuan Province
+                  Computer Design Competition (2023) and successfully applied in
+                  real archaeological analysis scenarios.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-full" data-project-category="全栈开发">
+            <header class="card-header">
+              <div>
+                <div class="project-title-row">
+                  <h3 class="card-title">Full-Stack E-commerce Management System</h3>
+                  <span class="tag-soft">Full-Stack Development</span>
+                </div>
+                <p class="card-subtitle">
+                  Full-Stack E-commerce Management System
+                </p>
+                <p class="card-subtitle">
+                  Full-Stack Developer · 2022.09 – 2023.02
+                </p>
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="card-label">Core tech stack:</div>
+              <div class="tag-list">
+                <span class="tag-soft">Spring Boot</span>
+                <span class="tag-soft">MyBatis</span>
+                <span class="tag-soft">MySQL</span>
+                <span class="tag-soft">Vue.js</span>
+                <span class="tag-soft">Element UI</span>
+                <span class="tag-soft">Redis</span>
+              </div>
+
+              <div class="project-details">
+                <p class="card-label">Project details:</p>
+                <ul class="bullet-list">
+                  <li>
+                    Built a front-end/back-end separated e-commerce management
+                    system using Spring Boot and Vue.js to manage products,
+                    orders, and users end-to-end.
+                  </li>
+                  <li>
+                    Implemented RESTful APIs with Spring Boot and MyBatis, and
+                    used Redis caching to significantly improve query
+                    performance.
+                  </li>
+                  <li>
+                    Created an admin dashboard with Vue.js and Element UI,
+                    supporting data visualization and bulk operations.
+                  </li>
+                  <li>
+                    Implemented full user access control, order state workflows,
+                    and analytics/reporting features.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-outcome">
+                <p class="card-label">Key outcomes:</p>
+                <p>
+                  After performance optimization, product query response time
+                  was reduced by <strong>60%</strong>, supporting over 1,000
+                  concurrent users.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-full" data-project-category="教育工具">
+            <header class="card-header">
+              <div>
+                <div class="project-title-row">
+                  <h3 class="card-title">
+                    Interactive Computer Architecture Learning System
+                  </h3>
+                  <span class="tag-soft">Educational Tools</span>
+                </div>
+                <p class="card-subtitle">
+                  Interactive Computer Architecture Learning System
+                </p>
+                <p class="card-subtitle">
+                  Primary Developer · 2022.09 – 2023.01
+                </p>
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="card-label">Core tech stack:</div>
+              <div class="tag-list">
+                <span class="tag-soft">Java</span>
+                <span class="tag-soft">Logisim</span>
+                <span class="tag-soft">HTML/CSS/JS</span>
+                <span class="tag-soft">Spring Boot</span>
+                <span class="tag-soft">MySQL</span>
+              </div>
+
+              <div class="project-details">
+                <p class="card-label">Project details:</p>
+                <ul class="bullet-list">
+                  <li>
+                    Designed an interactive learning system for undergraduate
+                    computer architecture courses to lower the entry barrier for
+                    complex topics.
+                  </li>
+                  <li>
+                    Integrated CPU instruction-set simulation, digital circuit
+                    visualization, and online assessment modules.
+                  </li>
+                  <li>
+                    Enabled students to practice circuit design through a web
+                    interface with real-time feedback and scoring.
+                  </li>
+                  <li>
+                    Built a question bank management module to let instructors
+                    define custom problems and lab tasks.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-outcome">
+                <p class="card-label">Key outcomes:</p>
+                <p>
+                  Registered as a computer software
+                  <strong>copyright</strong>
+                  and piloted in the computer architecture course at my
+                  university.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-full" data-project-category="网络安全">
+            <header class="card-header">
+              <div>
+                <div class="project-title-row">
+                  <h3 class="card-title">Web Application Security Testing Platform</h3>
+                  <span class="tag-soft">Network Security</span>
+                </div>
+                <p class="card-subtitle">
+                  Web Application Security Testing Platform
+                </p>
+                <p class="card-subtitle">
+                  Security Researcher · 2023.06 – 2023.09
+                </p>
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="card-label">Core tech stack:</div>
+              <div class="tag-list">
+                <span class="tag-soft">Burp Suite</span>
+                <span class="tag-soft">OWASP ZAP</span>
+                <span class="tag-soft">Python</span>
+                <span class="tag-soft">Selenium</span>
+                <span class="tag-soft">SQL Injection</span>
+              </div>
+
+              <div class="project-details">
+                <p class="card-label">Project details:</p>
+                <ul class="bullet-list">
+                  <li>
+                    Built an automated web application security testing platform
+                    based on Burp Suite and OWASP ZAP.
+                  </li>
+                  <li>
+                    Implemented automated scanning and detection for common web
+                    vulnerabilities such as SQL injection, XSS, and CSRF.
+                  </li>
+                  <li>
+                    Developed Python + Selenium automation scripts to improve
+                    vulnerability discovery efficiency.
+                  </li>
+                  <li>
+                    Authored reusable security assessment report templates to
+                    streamline remediation recommendations.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-outcome">
+                <p class="card-label">Key outcomes:</p>
+                <p>
+                  Discovered and reported <strong>15+</strong> web application
+                  vulnerabilities during the internship, helping the team
+                  complete remediation.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      © 2026 Zhou.Lu. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+

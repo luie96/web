@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zhou Lu - Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="top"></div>
+    <!-- 顶部社交媒体栏 -->
+    <div class="social-bar">
+      <div class="social-inner">
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+          <span class="social-icon">GH</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+          <span class="social-icon">in</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 透明导航栏 -->
+    <header class="navbar">
+      <div class="navbar-inner">
+        <div class="navbar-left">
+          <a href="#top" class="brand">Shania</a>
+        </div>
+        <nav class="navbar-center">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="experience.html" class="nav-link">Experience</a>
+          <a href="project.html" class="nav-link">Project</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="resume.html" class="btn btn-outline-primary nav-resume-btn">Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Home / Hero 区 -->
+      <section id="section-home" class="section section-hero visible">
+        <div class="hero">
+          <div class="hero-left">
+            <div class="hero-tag">
+              🎓 MSc in Information Technology Management @ Hong Kong Baptist University
+            </div>
+            <h1 class="hero-title">Hi, I'm Zhou Lu</h1>
+            <h2 class="hero-role">
+              AI-Driven <span id="skill-rotator"></span><span class="cursor">|</span>
+            </h2>
+            <p class="hero-subtitle">
+              With a Bachelor's background in Network Engineering, I focus on
+              <span class="highlight">full‑stack development</span>,
+              <span class="highlight">intrusion detection</span>, and
+              <span class="highlight">AI‑driven data analytics</span>. I have
+              internship experience in both full‑stack development and
+              <span class="highlight">cybersecurity</span> and am actively
+              seeking opportunities in software engineering, cybersecurity, and
+              data‑intensive systems.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary">✨ View My Projects</button>
+              <button class="btn btn-ghost">📄 Download Full Resume</button>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="avatar">
+              <div class="avatar-circle"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag-soft">Python</span>
+              <span class="tag-soft">SQL</span>
+              <span class="tag-soft">Django</span>
+              <span class="tag-soft">NIDS</span>
+              <span class="tag-soft">Penetration Testing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- Education 模块（首页子模块） -->
+      <section id="section-education" class="section">
+        <header class="section-header">
+          <h2>🎓 Education</h2>
+          <p class="section-subtitle">
+            My academic background and core coursework.
+          </p>
+        </header>
+        <div class="grid-2">
+          <article class="card">
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Hong Kong Baptist University
+                </h3>
+              </div>
+              <div class="card-meta">
+                2024 - 2025 · Hong Kong
+              </div>
+            </header>
+            <div class="card-body">
+              <p class="card-subtitle">
+                MSc in Information Technology Management
+              </p>
+              <p class="card-label">Core Courses</p>
+              <div class="tag-list">
+                <span class="tag-soft">Data Analytics</span>
+                <span class="tag-soft">Cybersecurity</span>
+                <span class="tag-soft">Cloud Computing</span>
+                <span class="tag-soft">Software Engineering</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Southwest Minzu University
+                </h3>
+              </div>
+              <div class="card-meta">
+                2020 - 2024 · Chengdu
+              </div>
+            </header>
+            <div class="card-body">
+              <p class="card-subtitle">
+                BEng in Network Engineering
+              </p>
+              <p class="card-label">Core Courses</p>
+              <div class="tag-list">
+                <span class="tag-soft">Computer Networks</span>
+                <span class="tag-soft">Operating Systems</span>
+                <span class="tag-soft">Database Systems</span>
+                <span class="tag-soft">Network Security</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- Experience 模块 -->
+      <section id="section-experience" class="section">
+        <header class="section-header">
+          <h2>💼 Professional Experience</h2>
+          <p class="section-subtitle">
+            My internship and professional work experience.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <div class="timeline-line"></div>
+
+          <article class="timeline-item card">
+            <div class="timeline-dot"></div>
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Full-Stack Development Intern · Company A
+                </h3>
+              </div>
+              <div class="card-meta">
+                2024 · Remote
+              </div>
+            </header>
+            <div class="card-body">
+              <ul class="bullet-list">
+                <li>
+                  Contributed to full‑stack feature development and optimization
+                  using <span class="highlight">ArkTS</span> and
+                  <span class="highlight">Spring Boot</span>.
+                </li>
+                <li>
+                  Designed and implemented RESTful APIs and front‑end/back‑end
+                  integration to improve stability and performance.
+                </li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag-soft">ArkTS</span>
+                <span class="tag-soft">Spring Boot</span>
+                <span class="tag-soft">REST API</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="timeline-dot"></div>
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Cybersecurity Intern · Company B
+                </h3>
+              </div>
+              <div class="card-meta">
+                2023 · Chengdu
+              </div>
+            </header>
+            <div class="card-body">
+              <ul class="bullet-list">
+                <li>
+                  Performed penetration testing and vulnerability assessment
+                  using <span class="highlight">Burp Suite</span>.
+                </li>
+                <li>
+                  Analyzed network traffic logs to support internal
+                  <span class="highlight">intrusion detection</span> rule
+                  optimization and deployment.
+                </li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag-soft">Burp Suite</span>
+                <span class="tag-soft">Penetration Testing</span>
+                <span class="tag-soft">Network Traffic Analysis</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="timeline-dot"></div>
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Administrative Assistant Intern · Company C
+                </h3>
+              </div>
+              <div class="card-meta">
+                2022 · Chengdu
+              </div>
+            </header>
+            <div class="card-body">
+              <ul class="bullet-list">
+                <li>
+                  Assisted with daily administrative support and documentation
+                  management to ensure efficient project coordination.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- Projects 模块 -->
+      <section id="section-projects" class="section">
+        <header class="section-header">
+          <h2>🚀 Technical Projects</h2>
+          <p class="section-subtitle">
+            A selection of my key technical projects and outcomes.
+          </p>
+          <a href="project.html" class="link-primary">View All Projects</a>
+        </header>
+
+        <div class="project-grid">
+          <article class="card project-card">
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  NIDS Intrusion Detection System
+                </h3>
+              </div>
+              <div class="card-meta">
+                2023
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag-soft">Python</span>
+                <span class="tag-soft">NIDS</span>
+                <span class="tag-soft">Network Security</span>
+              </div>
+              <p class="card-text">
+                Built an intrusion detection model based on network traffic
+                features, covering multiple attack scenarios and supporting a
+                combined rules‑plus‑model detection approach.
+              </p>
+              <p class="card-highlight">
+                Achieved a detection accuracy of 96.99%.
+              </p>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  AI Archaeology Similarity Analysis Platform
+                </h3>
+              </div>
+              <div class="card-meta">
+                2022
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag-soft">Python</span>
+                <span class="tag-soft">AI</span>
+                <span class="tag-soft">Data Analysis</span>
+              </div>
+              <p class="card-text">
+                Developed a similarity analysis and visualization platform for
+                archaeological artifacts, supporting multi‑dimensional search
+                and academic research assistance.
+              </p>
+              <p class="card-highlight">
+                Awarded Third Prize in a provincial computer design competition.
+              </p>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Computer Architecture Interactive Learning System
+                </h3>
+              </div>
+              <div class="card-meta">
+                2021
+              </div>
+            </header>
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag-soft">JavaScript</span>
+                <span class="tag-soft">Education Tools</span>
+              </div>
+              <p class="card-text">
+                Designed an interactive learning system for computer
+                architecture courses to help students understand complex
+                hardware and instruction flows.
+              </p>
+              <p class="card-highlight">
+                Registered as official computer software copyright.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- Skills 模块 -->
+      <section id="section-skills" class="section">
+        <header class="section-header">
+          <h2>🛠️ Skills &amp; Certifications</h2>
+          <p class="section-subtitle">
+            My professional skills and certifications.
+          </p>
+        </header>
+
+        <div class="grid-3">
+          <article class="skill-card">
+            <div class="skill-card-icon">💻</div>
+            <h3 class="skill-card-title">Languages &amp; Frameworks</h3>
+            <div class="skill-tag-list">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">HTML/CSS/JavaScript</span>
+              <span class="skill-tag">Django</span>
+              <span class="skill-tag">Spring Boot</span>
+              <span class="skill-tag">ArkTS</span>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-icon">🔒</div>
+            <h3 class="skill-card-title">Cybersecurity &amp; Networking</h3>
+            <div class="skill-tag-list">
+              <span class="skill-tag">渗透测试</span>
+              <span class="skill-tag">漏洞评估</span>
+              <span class="skill-tag">网络流量分析</span>
+              <span class="skill-tag">NIDS 实现</span>
+              <span class="skill-tag">Web 应用加固</span>
+            </div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card-icon">🗄️</div>
+            <h3 class="skill-card-title">Databases &amp; Platforms</h3>
+            <div class="skill-tag-list">
+              <span class="skill-tag">Oracle</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Neo4j</span>
+              <span class="skill-tag">Linux/Windows</span>
+              <span class="skill-tag">Logisim</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="card" style="margin-top: 2.5rem;">
+          <h3 class="cert-title">📑 补充资质</h3>
+          <div class="cert-list">
+            <div class="cert-item">
+              <span class="cert-label">语言证书</span>
+              <span class="cert-value">IELTS 6.0 (雅思)</span>
+            </div>
+            <div class="cert-item">
+              <span class="cert-label">论文发表</span>
+              <span class="cert-value">《基于图神经网络的考古文物相似性研究》，已投稿至国内核心期刊</span>
+            </div>
+            <div class="cert-item">
+              <span class="cert-label">获奖荣誉</span>
+              <span class="cert-value">四川省计算机设计大赛三等奖 (2023)；校级优秀学生干部</span>
+            </div>
+            <div class="cert-item">
+              <span class="cert-label">软件著作权</span>
+              <span class="cert-value">计算机体系结构互动学习系统 V1.0，已登记软件著作权</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- Leadership 模块 -->
+      <section id="section-leadership" class="section">
+        <header class="section-header">
+          <h2>🤝 Leadership &amp; Engagement</h2>
+          <p class="section-subtitle">
+            My experience in campus organizations and coordination roles.
+          </p>
+        </header>
+
+        <div class="grid-2">
+          <article class="card">
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Minister, Student Union Publicity Department
+                </h3>
+              </div>
+              <div class="card-meta">
+                2021 - 2023
+              </div>
+            </header>
+            <div class="card-body">
+              <ul class="bullet-list">
+                <li>
+                  Led planning and execution of campus event publicity,
+                  coordinating multiple stakeholders to deliver high‑quality
+                  outcomes.
+                </li>
+                <li>
+                  Coordinated cross‑department collaboration to increase event
+                  participation and strengthen campus brand influence.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <header class="card-header">
+              <div>
+                <h3 class="card-title">
+                  Class Monitor
+                </h3>
+              </div>
+              <div class="card-meta">
+                2020 - 2024
+              </div>
+            </header>
+            <div class="card-body">
+              <ul class="bullet-list">
+                <li>
+                  Managed day‑to‑day class coordination and communication to
+                  ensure smooth teaching and event operations.
+                </li>
+                <li>
+                  Organized multiple class and faculty activities to strengthen
+                  teamwork and cohesion.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <div class="section-divider"></div>
+
+      <!-- Contact 页 -->
+      <section id="section-contact" class="section">
+        <header class="section-header"></header>
+        <div style="text-align: center; margin-top: 2rem;">
+          <a
+            href="contact.html"
+            class="btn btn-primary"
+            style="padding: 1rem 3rem; font-size: 1.1rem;"
+          >
+            Get in Touch
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      © 2026 Zhou.Lu. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Library - Zhou Lu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="top"></div>
+    <div class="social-bar">
+      <div class="social-inner">
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+          <span class="social-icon">GH</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+          <span class="social-icon">in</span>
+        </a>
+      </div>
+    </div>
+
+    <header class="navbar">
+      <div class="navbar-inner">
+        <div class="navbar-left">
+          <a href="#top" class="brand">Shania</a>
+        </div>
+        <nav class="navbar-center">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="experience.html" class="nav-link">Experience</a>
+          <a href="project.html" class="nav-link">Project</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="resume.html" class="btn btn-outline-primary nav-resume-btn">Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <!-- Resume library header with icon, title, subtitle and scrollable nav -->
+        <div class="resume-library-header">
+          <div class="resume-library-title-wrapper">
+            <span class="title-icon">📄</span>
+            <h1>Targeted Resume Library</h1>
+          </div>
+          <p class="resume-library-subtitle">
+            Role-specific resumes tailored for different positions, available
+            for online viewing or PDF download.
+          </p>
+
+          <div class="resume-nav-wrapper">
+            <button
+              class="resume-nav-arrow arrow-left"
+              type="button"
+              aria-label="Scroll resume tabs left"
+            >
+              ◀
+            </button>
+
+            <div class="resume-nav-scroll">
+              <button
+                class="resume-nav-btn active"
+                type="button"
+                data-resume-target="fullstack"
+              >
+                Full-Stack Engineer
+              </button>
+              <button
+                class="resume-nav-btn"
+                type="button"
+                data-resume-target="backend"
+              >
+                Backend Engineer
+              </button>
+              <button
+                class="resume-nav-btn"
+                type="button"
+                data-resume-target="frontend"
+              >
+                Frontend Engineer
+              </button>
+              <button
+                class="resume-nav-btn"
+                type="button"
+                data-resume-target="data"
+              >
+                Data Analyst
+              </button>
+              <button
+                class="resume-nav-btn"
+                type="button"
+                data-resume-target="security"
+              >
+                Technical Support / Cybersecurity
+              </button>
+              <button
+                class="resume-nav-btn"
+                type="button"
+                data-resume-target="research"
+              >
+                Research Assistant
+              </button>
+              <button
+                class="resume-nav-btn"
+                type="button"
+                data-resume-target="design"
+              >
+                UI Designer
+              </button>
+            </div>
+
+            <button
+              class="resume-nav-arrow arrow-right"
+              type="button"
+              aria-label="Scroll resume tabs right"
+            >
+              ▶
+            </button>
+          </div>
+        </div>
+
+        <div class="resume-sections">
+          <!-- Full-Stack Engineer -->
+          <section id="fullstack" class="resume-section visible">
+            <header class="resume-header">
+              <div>
+                <h2>Full-Stack Engineer</h2>
+                <p class="resume-tags">
+                  Full-Stack Development | Front-End &amp; Back-End Architecture
+                  | Project Delivery
+                </p>
+              </div>
+              <button class="btn btn-primary">📥 Download PDF Resume</button>
+            </header>
+
+              <div class="resume-card">
+              <div class="resume-personal">
+                <h3>Zhou Lu</h3>
+                <p>
+                  Full-Stack Engineer · Full-Stack Development | Front-End
+                  &amp; Back-End Architecture | Project Delivery
+                </p>
+                <div class="resume-contact-row">
+                  <span>📧 zhoul.work@example.com</span>
+                  <span>📱 +852 1234 5678</span>
+                  <span>📍 Hong Kong</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Education</h4>
+                <div class="resume-edu-list">
+                  <div class="resume-edu-item">
+                    <div class="resume-edu-head">
+                      <p class="resume-edu-school">Hong Kong Baptist University</p>
+                      <p class="resume-edu-time">2024 – 2025</p>
+                    </div>
+                    <p class="resume-edu-degree">
+                      Master of Science in Information Technology Management
+                    </p>
+                    <p class="resume-edu-extra">
+                      Core courses: Information Security, Cloud Computing, Big
+                      Data Analytics, Machine Learning
+                    </p>
+                  </div>
+                  <div class="resume-edu-item">
+                    <div class="resume-edu-head">
+                      <p class="resume-edu-school">Southwest Minzu University</p>
+                      <p class="resume-edu-time">2020 – 2024</p>
+                    </div>
+                    <p class="resume-edu-degree">
+                      Bachelor of Engineering in Network Engineering
+                    </p>
+                    <p class="resume-edu-extra">
+                      Core courses: Computer Networks, Operating Systems, Data
+                      Structures &amp; Algorithms, Network Security
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Internship Experience</h4>
+                <div class="resume-exp-item">
+                  <div class="resume-exp-head">
+                    <div>
+                      <p class="resume-exp-company">Huawei Technologies Co., Ltd.</p>
+                      <p class="resume-exp-role">Full-Stack Developer Intern</p>
+                    </div>
+                    <p class="resume-exp-time">2022.07 – 2022.09</p>
+                  </div>
+                  <ul class="resume-exp-list">
+                    <li>
+                      Participated in HarmonyOS ecosystem app development using
+                      ArkTS and ArkUI to build native HarmonyOS applications.
+                    </li>
+                    <li>
+                      Developed backend RESTful APIs with Spring Boot and
+                      MyBatis to implement data persistence and business logic.
+                    </li>
+                    <li>
+                      Handled front-end/back-end integration and API testing,
+                      documenting endpoints with Postman.
+                    </li>
+                  </ul>
+                </div>
+                <div class="resume-exp-item">
+                  <div class="resume-exp-head">
+                    <div>
+                      <p class="resume-exp-company">Sangfor Technologies Co., Ltd.</p>
+                      <p class="resume-exp-role">Cybersecurity Engineer Intern</p>
+                    </div>
+                    <p class="resume-exp-time">2023.06 – 2023.09</p>
+                  </div>
+                  <ul class="resume-exp-list">
+                    <li>
+                      Performed web application security testing using Burp
+                      Suite and OWASP ZAP, identifying and reporting 15+
+                      vulnerabilities.
+                    </li>
+                    <li>
+                      Helped optimize rules for an intrusion detection system
+                      (NIDS), reducing false positives by 18%.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Project Experience</h4>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">NIDS Intrusion Detection System</p>
+                  <p class="resume-project-text">
+                    Machine learning–based network intrusion detection system
+                    using a Random Forest model to classify network traffic in
+                    real time; validated on the KDD Cup 99 dataset with 96.99%
+                    detection accuracy.
+                  </p>
+                </div>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">
+                    Full-Stack E-commerce Management System
+                  </p>
+                  <p class="resume-project-text">
+                    Front-end/back-end separated e-commerce management system
+                    based on Spring Boot and Vue.js; performance optimization
+                    reduced product query response time by 60%.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Core Skills</h4>
+                <div class="resume-skill-tags">
+                  <span>Java</span><span>Python</span><span>JavaScript</span><span>Spring Boot</span
+                  ><span>Django</span><span>React</span><span>Vue.js</span><span>MySQL</span
+                  ><span>Redis</span><span>Git</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Certifications &amp; Honors</h4>
+                <ul class="resume-exp-list">
+                  <li>
+                    Computer software copyright for an Interactive Computer
+                    Architecture Learning System.
+                  </li>
+                  <li>
+                    Third Prize, Sichuan Province Computer Design Competition
+                    (2023).
+                  </li>
+                  <li>
+                    Outstanding Student Leader, Southwest Minzu University
+                    (Academic Year 2021–2022).
+                  </li>
+                  <li>
+                    Outstanding Department of the Year, Student Union Publicity
+                    Department (2022).
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- Backend Engineer -->
+          <section id="backend" class="resume-section">
+            <header class="resume-header">
+              <div>
+                <h2>Backend Engineer</h2>
+                <p class="resume-tags">
+                  Backend Architecture | Microservices | Database Optimization
+                </p>
+              </div>
+              <button class="btn btn-primary">📥 Download PDF Resume</button>
+            </header>
+
+              <div class="resume-card">
+              <div class="resume-personal">
+                <h3>Zhou Lu</h3>
+                <p>
+                  Backend Engineer · Backend Architecture | Microservices |
+                  Database Optimization
+                </p>
+                <div class="resume-contact-row">
+                  <span>📧 zhoul.work@example.com</span>
+                  <span>📱 +852 1234 5678</span>
+                  <span>📍 Hong Kong</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Education</h4>
+                <!-- Same as full-stack, reusable -->
+                <div class="resume-edu-list">
+                  <div class="resume-edu-item">
+                    <div class="resume-edu-head">
+                      <p class="resume-edu-school">Hong Kong Baptist University</p>
+                      <p class="resume-edu-time">2024 – 2025</p>
+                    </div>
+                    <p class="resume-edu-degree">
+                      Master of Science in Information Technology Management
+                    </p>
+                    <p class="resume-edu-extra">
+                      Core courses: Information Security, Cloud Computing, Big
+                      Data Analytics, Machine Learning
+                    </p>
+                  </div>
+                  <div class="resume-edu-item">
+                    <div class="resume-edu-head">
+                      <p class="resume-edu-school">Southwest Minzu University</p>
+                      <p class="resume-edu-time">2020 – 2024</p>
+                    </div>
+                    <p class="resume-edu-degree">
+                      Bachelor of Engineering in Network Engineering
+                    </p>
+                    <p class="resume-edu-extra">
+                      Core courses: Computer Networks, Operating Systems, Data
+                      Structures &amp; Algorithms, Network Security
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Internship Experience</h4>
+                <div class="resume-exp-item">
+                  <div class="resume-exp-head">
+                    <div>
+                      <p class="resume-exp-company">Huawei Technologies Co., Ltd.</p>
+                      <p class="resume-exp-role">Full-Stack Developer Intern</p>
+                    </div>
+                    <p class="resume-exp-time">2022.07 – 2022.09</p>
+                  </div>
+                  <ul class="resume-exp-list">
+                    <li>
+                      Developed backend RESTful APIs using Spring Boot and
+                      MyBatis, focusing on core business modules.
+                    </li>
+                    <li>
+                      Assisted with database schema design and SQL performance
+                      tuning to improve API response efficiency.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Project Experience</h4>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">
+                    Full-Stack E-commerce Management System
+                  </p>
+                  <p class="resume-project-text">
+                    E-commerce management system built with Spring Boot and
+                    Vue.js, supporting end-to-end management of products,
+                    orders, and users.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Core Skills</h4>
+                <div class="resume-skill-tags">
+                  <span>Java</span><span>Python</span><span>Spring Boot</span><span>MyBatis</span
+                  ><span>MySQL</span><span>Redis</span><span>RESTful API</span><span>Microservices</span
+                  ><span>Docker</span><span>Git</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Certifications &amp; Honors</h4>
+                <ul class="resume-exp-list">
+                  <li>
+                    Computer software copyright for an Interactive Computer
+                    Architecture Learning System.
+                  </li>
+                  <li>
+                    Third Prize, Sichuan Province Computer Design Competition
+                    (2023).
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- Frontend Engineer -->
+          <section id="frontend" class="resume-section">
+            <header class="resume-header">
+              <div>
+                <h2>Frontend Engineer</h2>
+                <p class="resume-tags">
+                  Front-End Development | UI/UX | Responsive Design
+                </p>
+              </div>
+              <button class="btn btn-primary">📥 Download PDF Resume</button>
+            </header>
+
+              <div class="resume-card">
+              <div class="resume-personal">
+                <h3>Zhou Lu</h3>
+                <p>
+                  Frontend Engineer · Front-End Development | Interaction
+                  Design | Performance Optimization
+                </p>
+                <div class="resume-contact-row">
+                  <span>📧 zhoul.work@example.com</span>
+                  <span>📱 +852 1234 5678</span>
+                  <span>📍 Hong Kong</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Education</h4>
+                <div class="resume-edu-list">
+                  <div class="resume-edu-item">
+                    <div class="resume-edu-head">
+                      <p class="resume-edu-school">Hong Kong Baptist University</p>
+                      <p class="resume-edu-time">2024 – 2025</p>
+                    </div>
+                    <p class="resume-edu-degree">
+                      Master of Science in Information Technology Management
+                    </p>
+                  </div>
+                  <div class="resume-edu-item">
+                    <div class="resume-edu-head">
+                      <p class="resume-edu-school">Southwest Minzu University</p>
+                      <p class="resume-edu-time">2020 – 2024</p>
+                    </div>
+                    <p class="resume-edu-degree">
+                      Bachelor of Engineering in Network Engineering
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Project Experience</h4>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">
+                    Interactive Computer Architecture Learning System
+                  </p>
+                  <p class="resume-project-text">
+                    Led front-end interaction design and implementation,
+                    supporting complex interactive components and visualizing
+                    teaching content to enhance learning outcomes.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Core Skills</h4>
+                <div class="resume-skill-tags">
+                  <span>JavaScript</span><span>TypeScript</span><span>React</span><span>Vue.js</span
+                  ><span>HTML/CSS</span><span>Responsive Design</span><span>UI/UX</span><span>Webpack</span
+                  ><span>Git</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Data Analyst -->
+          <section id="data" class="resume-section">
+            <header class="resume-header">
+              <div>
+                <h2>Data Analyst</h2>
+                <p class="resume-tags">
+                  Data Mining | Visual Analytics | SQL/Python
+                </p>
+              </div>
+              <button class="btn btn-primary">📥 Download PDF Resume</button>
+            </header>
+
+              <div class="resume-card">
+              <div class="resume-personal">
+                <h3>Zhou Lu</h3>
+                <p>
+                  Data Analyst · Data Mining | Visual Analytics | Business
+                  Insights
+                </p>
+                <div class="resume-contact-row">
+                  <span>📧 zhoul.work@example.com</span>
+                  <span>📱 +852 1234 5678</span>
+                  <span>📍 Hong Kong</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Internship Experience</h4>
+                <div class="resume-exp-item">
+                  <div class="resume-exp-head">
+                    <div>
+                      <p class="resume-exp-company">ByteDance Co., Ltd.</p>
+                      <p class="resume-exp-role">Data Analyst Intern</p>
+                    </div>
+                    <p class="resume-exp-time">2021.12 – 2022.03</p>
+                  </div>
+                  <ul class="resume-exp-list">
+                    <li>
+                      Analyzed user behavior data on the Douyin e-commerce
+                      platform, using SQL to extract and clean data for over 1
+                      million users.
+                    </li>
+                    <li>
+                      Performed data modeling and visualization with Python
+                      (Pandas, NumPy, Matplotlib).
+                    </li>
+                    <li>
+                      Assisted the product team with A/B test analysis and
+                      delivered reports to support product decisions.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Project Experience</h4>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">
+                    AI Archaeology Similarity Analysis Platform
+                  </p>
+                  <p class="resume-project-text">
+                    AI-assisted analysis platform for archaeological research,
+                    leveraging graph neural networks and a graph database for
+                    similarity analysis and visualization.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Core Skills</h4>
+                <div class="resume-skill-tags">
+                  <span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span
+                  ><span>Matplotlib</span><span>Data Mining</span><span>A/B Testing</span><span>Excel</span
+                  ><span>Tableau</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Technical Support / Cybersecurity -->
+          <section id="security" class="resume-section">
+            <header class="resume-header">
+              <div>
+                <h2>Technical Support / Cybersecurity</h2>
+                <p class="resume-tags">
+                  Security Testing | Vulnerability Analysis | NIDS
+                </p>
+              </div>
+              <button class="btn btn-primary">📥 Download PDF Resume</button>
+            </header>
+
+              <div class="resume-card">
+              <div class="resume-personal">
+                <h3>Zhou Lu</h3>
+                <p>
+                  Security Engineer / Support · Penetration Testing | Intrusion
+                  Detection | Security Operations
+                </p>
+                <div class="resume-contact-row">
+                  <span>📧 zhoul.work@example.com</span>
+                  <span>📱 +852 1234 5678</span>
+                  <span>📍 Hong Kong</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Internship Experience</h4>
+                <div class="resume-exp-item">
+                  <div class="resume-exp-head">
+                    <div>
+                      <p class="resume-exp-company">Sangfor Technologies Co., Ltd.</p>
+                      <p class="resume-exp-role">Cybersecurity Engineer Intern</p>
+                    </div>
+                    <p class="resume-exp-time">2023.06 – 2023.09</p>
+                  </div>
+                  <ul class="resume-exp-list">
+                    <li>
+                      Performed web application security testing using Burp
+                      Suite and OWASP ZAP, discovering and reporting multiple
+                      vulnerabilities.
+                    </li>
+                    <li>
+                      Assisted with NIDS rule tuning and false-positive
+                      analysis, improving detection accuracy.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Project Experience</h4>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">NIDS Intrusion Detection System</p>
+                  <p class="resume-project-text">
+                    Network intrusion detection system combining machine
+                    learning and rule-based detection to cover major attack
+                    types, achieving 96.99% detection accuracy.
+                  </p>
+                </div>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">
+                    Web Application Security Testing Platform
+                  </p>
+                  <p class="resume-project-text">
+                    Automated testing platform integrating Burp Suite and OWASP
+                    ZAP for web vulnerability scanning and report generation.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Core Skills</h4>
+                <div class="resume-skill-tags">
+                  <span>Burp Suite</span><span>OWASP ZAP</span><span>NIDS</span><span>Penetration Testing</span
+                  ><span>Python</span><span>Network Security</span><span>Vulnerability Assessment</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Research Assistant -->
+          <section id="research" class="resume-section">
+            <header class="resume-header">
+              <div>
+                <h2>Research Assistant</h2>
+                <p class="resume-tags">
+                  Academic Research | Data Processing | Paper Writing
+                </p>
+              </div>
+              <button class="btn btn-primary">📥 Download PDF Resume</button>
+            </header>
+
+              <div class="resume-card">
+              <div class="resume-personal">
+                <h3>Zhou Lu</h3>
+                <p>
+                  Research Assistant · Academic Research | Data Experiments |
+                  Paper Writing
+                </p>
+                <div class="resume-contact-row">
+                  <span>📧 zhoul.work@example.com</span>
+                  <span>📱 +852 1234 5678</span>
+                  <span>📍 Hong Kong</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Relevant Project Experience</h4>
+                <div class="resume-project-item">
+                  <p class="resume-project-title">
+                    AI Archaeology Similarity Analysis Platform
+                  </p>
+                  <p class="resume-project-text">
+                    Supports archaeological research by enabling similarity
+                    modeling and visual analysis of large-scale artifact
+                    datasets, providing data foundations for academic papers.
+                  </p>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Core Skills</h4>
+                <div class="resume-skill-tags">
+                  <span>Python</span><span>Data Analysis</span><span>Academic Writing</span
+                  ><span>Research Methodology</span><span>SPSS</span><span>LaTeX</span
+                  ><span>Literature Review</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- UI Designer -->
+          <section id="design" class="resume-section">
+            <header class="resume-header">
+              <div>
+                <h2>UI Designer</h2>
+                <p class="resume-tags">
+                  Interface Design | User Experience | Visual Communication
+                </p>
+              </div>
+              <button class="btn btn-primary">📥 Download PDF Resume</button>
+            </header>
+
+              <div class="resume-card">
+              <div class="resume-personal">
+                <h3>Zhou Lu</h3>
+                <p>
+                  UI Designer · Interface Design | Interaction Experience |
+                  Design Systems
+                </p>
+                <div class="resume-contact-row">
+                  <span>📧 zhoul.work@example.com</span>
+                  <span>📱 +852 1234 5678</span>
+                  <span>📍 Hong Kong</span>
+                </div>
+              </div>
+
+              <div class="resume-block-section">
+                <h4>Core Skills</h4>
+                <div class="resume-skill-tags">
+                  <span>Figma</span><span>Adobe XD</span><span>Sketch</span><span>Photoshop</span
+                  ><span>Illustrator</span><span>UI Design</span><span>UX Research</span><span>Prototyping</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      © 2026 Zhou.Lu. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
